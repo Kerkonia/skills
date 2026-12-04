@@ -51,14 +51,22 @@ def folders(root: Path, pattern: str):
                 yield d, (match.relative_to(root).parts[x_index] if x_index is not None else None)
 
 
-def copy(src: Path, dst: Path, ignore=()):
+def inside(path: Path, boundary: Path) -> bool:
+    """True when the path, with every link resolved, stays in the source repository."""
+    return path.resolve().is_relative_to(boundary)
+
+
+def copy(src: Path, dst: Path, boundary: Path, ignore=()):
+    """Copies a folder. `boundary` is the resolved root of the source repository: nothing outside it is read."""
     if dst.exists():
         shutil.rmtree(dst)
-    real = src.resolve()
+    if src.is_symlink() or not inside(src, boundary):
+        print(f'  skipped, leaves the repository: {src}')
+        return
     for f in src.rglob('*'):
         rel = f.relative_to(src).as_posix()
         # A link in a third-party repository could point at a file of this machine: links are never followed
-        if f.is_symlink() or not f.resolve().is_relative_to(real):
+        if f.is_symlink() or not inside(f, boundary):
             continue
         if any(part in IGNORED for part in f.relative_to(src).parts) or not f.is_file() or rel.startswith(tuple(ignore)):
             continue
@@ -88,7 +96,7 @@ def main(clones: Path):
         p['skills'][name] = source['id']
         p['sources'].add(source['id'])
         p['licenses'].add(source['license'])
-        copy(folder, HERE / 'plugins' / plugin / 'skills' / name, source.get('ignore', ()))
+        copy(folder, HERE / 'plugins' / plugin / 'skills' / name, root.resolve(), source.get('ignore', ()))
 
     for s in sources['sources']:
         root = clones / s.get('clone', s['repo'].split(' ')[0].replace('/', '_'))
@@ -100,7 +108,7 @@ def main(clones: Path):
             (f for f in sorted(root.iterdir()) if f.is_file() and re.match(r'(?i)licen[cs]e', f.name)), None)
         if 'declared_license' in s:
             (HERE / 'licenses' / f'{s["id"]}.txt').write_text(s['declared_license'] + '\n')
-        elif lic is None or lic.is_symlink() or not lic.resolve().is_relative_to(root.resolve()):
+        elif lic is None or lic.is_symlink() or not inside(lic, root.resolve()):
             sys.exit(f'{s["id"]}: no license file found inside the repository')
         else:
             shutil.copy2(lic, HERE / 'licenses' / f'{s["id"]}.txt')
@@ -128,9 +136,11 @@ def main(clones: Path):
         target = HERE / 'templates' / t['id']
         for path in t['copy']:
             src = root / path
+            if src.is_symlink() or not inside(src, root.resolve()):
+                sys.exit(f'{t["id"]}: {path} leaves the repository')
             if src.is_dir():
-                copy(src, target / path)
-            elif src.is_file() and not src.is_symlink():
+                copy(src, target / path, root.resolve())
+            elif src.is_file():
                 target.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(src, target / path, follow_symlinks=False)
         print(f'template {t["id"]} copied')
