@@ -1,0 +1,9 @@
+{
+  "name": "adobe-commerce",
+  "version": "1.0.0",
+  "description": "Produits Adobe (commerce) : skills officiels d'Adobe.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

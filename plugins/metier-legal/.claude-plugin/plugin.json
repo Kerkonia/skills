@@ -1,0 +1,9 @@
+{
+  "name": "metier-legal",
+  "version": "1.0.0",
+  "description": "Juridique : relecture de contrat, conformité, NDA, réponses types, suivi des risques.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "metier-engineering",
+  "version": "1.0.0",
+  "description": "Ingénierie : architecture, conception de système, revue de code, gestion d'incident, déploiement, dette technique, tests, documentation.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

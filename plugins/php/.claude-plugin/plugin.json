@@ -1,0 +1,9 @@
+{
+  "name": "php",
+  "version": "1.0.0",
+  "description": "PHP et Symfony au quotidien, en français (Efficience IT) : revue, tests, PHPStan, refactorisation, DTO, CRUD, commandes, Messenger, API Platform, Twig, fixtures, Docker, CI, sécurité, performance, montée de version, plan, débogage, accueil d'un nouvel arrivant.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

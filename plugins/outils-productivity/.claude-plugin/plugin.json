@@ -1,0 +1,9 @@
+{
+  "name": "outils-productivity",
+  "version": "1.0.0",
+  "description": "Productivité (TerminalSkills) : notes, agendas, tâches.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

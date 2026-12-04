@@ -1,0 +1,9 @@
+{
+  "name": "outils-automation",
+  "version": "1.0.0",
+  "description": "Automatisation (TerminalSkills) : n8n, scripts, robots, planification.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

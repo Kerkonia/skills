@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-revenue",
+  "version": "1.0.0",
+  "description": "Revenus : ventes, tarification, prévisions commerciales (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

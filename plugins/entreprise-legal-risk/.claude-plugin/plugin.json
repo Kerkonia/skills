@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-legal-risk",
+  "version": "1.0.0",
+  "description": "Juridique et risques : contrats, conformité, gestion des risques (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

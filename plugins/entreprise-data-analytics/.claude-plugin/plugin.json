@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-data-analytics",
+  "version": "1.0.0",
+  "description": "Analyse de données : indicateurs, tableaux de bord, études (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

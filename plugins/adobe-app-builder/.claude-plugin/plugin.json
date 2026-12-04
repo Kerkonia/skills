@@ -1,0 +1,9 @@
+{
+  "name": "adobe-app-builder",
+  "version": "1.0.0",
+  "description": "Produits Adobe (app-builder) : skills officiels d'Adobe.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

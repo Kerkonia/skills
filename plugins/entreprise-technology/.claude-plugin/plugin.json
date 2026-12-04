@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-technology",
+  "version": "1.0.0",
+  "description": "Technologie : architecture, développement, revue de code, infrastructure (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

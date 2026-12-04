@@ -1,0 +1,9 @@
+{
+  "name": "metier-design",
+  "version": "1.0.0",
+  "description": "Design produit : critique, système de design, recherche utilisateur, accessibilité, transmission aux développeurs.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

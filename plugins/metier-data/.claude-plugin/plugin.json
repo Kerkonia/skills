@@ -1,0 +1,9 @@
+{
+  "name": "metier-data",
+  "version": "1.0.0",
+  "description": "Données : requêtes SQL, exploration, graphiques, tableaux de bord, contrôle des données, statistiques.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

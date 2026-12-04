@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-pmo",
+  "version": "1.0.0",
+  "description": "Gestion de projets : planning, risques, comités, portefeuille (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

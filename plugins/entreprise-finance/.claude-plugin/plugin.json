@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-finance",
+  "version": "1.0.0",
+  "description": "Finance d'entreprise : budget, prévisions, contrôle de gestion (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "interface",
+  "version": "1.0.0",
+  "description": "Interfaces soignées : animation, mise en page, couleurs, typographie, accessibilité, relecture d'écran (skills d'Emil Kowalski et de Jakub Krehel), figures isométriques explicatives (anatomy).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-executive",
+  "version": "1.0.0",
+  "description": "Direction générale : décisions, comités, communication de dirigeant (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

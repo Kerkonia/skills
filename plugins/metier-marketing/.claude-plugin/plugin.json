@@ -1,0 +1,9 @@
+{
+  "name": "metier-marketing",
+  "version": "1.0.0",
+  "description": "Marketing : plan de campagne, contenus, référencement, relecture de marque, analyse de performance.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

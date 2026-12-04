@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-product",
+  "version": "1.0.0",
+  "description": "Produit : découverte, spécifications, feuille de route (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

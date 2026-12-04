@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-demand-generation",
+  "version": "1.0.0",
+  "description": "Génération de la demande : campagnes, prospects, conversion (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

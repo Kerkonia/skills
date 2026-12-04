@@ -1,0 +1,224 @@
+{
+ "_lisez-moi": "Une entrée par dépôt repris. 'commit' fige la version copiée ; 'plugins' associe un plugin du catalogue à des motifs de dossiers (chacun contient un SKILL.md). '{x}' prend le nom du dossier trouvé à cet endroit. 'par_categorie' range les skills selon le champ metadata.category de leur en-tête. Relancer : python3 scripts/importer.py <dossier des clones>.",
+ "sources": [
+  {
+   "id": "superpowers",
+   "depot": "obra/superpowers",
+   "commit": "22f0b46",
+   "licence": "MIT",
+   "plugins": {
+    "methode": [
+     "skills/*"
+    ]
+   }
+  },
+  {
+   "id": "superpowers-symfony",
+   "depot": "dev-toolings/superpowers-symfony",
+   "commit": "83522d88f20313c1db6f042a5a49c0e9e0b258b1",
+   "licence": "MIT",
+   "plugins": {
+    "symfony": [
+     "content/skills/*"
+    ]
+   },
+   "exclure": [
+    "brainstorming",
+    "writing-plans",
+    "executing-plans"
+   ]
+  },
+  {
+   "id": "claude-skills-php",
+   "depot": "efficience-it/claude-skills-php",
+   "commit": "5019ee2380e090a9a35666f4d7ad3630d8de1129",
+   "licence": "MIT",
+   "licence_declaree": "Le dépôt efficience-it/claude-skills-php n'a pas de fichier LICENSE. Son README déclare, section « Licence » : MIT. Maintenu par Efficience IT (https://www.itefficience.com).",
+   "plugins": {
+    "php": [
+     ".claude/skills/*"
+    ]
+   }
+  },
+  {
+   "id": "diagram-design",
+   "depot": "cathrynlavery/diagram-design",
+   "commit": "8a6398c",
+   "licence": "MIT",
+   "plugins": {
+    "redaction": [
+     "**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "ste80-humanizer",
+   "depot": "Dodaios/ste80-humanizer",
+   "commit": "dc94757",
+   "licence": "MIT",
+   "plugins": {
+    "redaction": [
+     "**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "book-to-skill",
+   "depot": "virgiliojr94/book-to-skill",
+   "commit": "7675fe1",
+   "licence": "MIT",
+   "plugins": {
+    "redaction": [
+     "**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "blender-skills",
+   "depot": "EL4CTEO/blender-skills",
+   "commit": "71f20f2",
+   "licence": "MIT",
+   "plugins": {
+    "blender": [
+     "**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "anatomy",
+   "depot": "wheresryan22/anatomy",
+   "commit": "1482e84",
+   "licence": "MIT",
+   "plugins": {
+    "interface": [
+     "**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "emil-skills",
+   "depot": "emilkowalski/skills (copie d'OpenBot, CopilotKit/OpenBot)",
+   "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+   "licence": "MIT",
+   "fichier_licence": ".claude/skills/EMIL-SKILLS-LICENSE",
+   "clone": "CopilotKit_OpenBot",
+   "commit_clone": "ab684e5906b680096d8eff99153ef893d1b8409e",
+   "plugins": {
+    "interface": [
+     ".claude/skills/{animate,animate-expo,animation-performance,animation-vocabulary,apple-design,ask-emil,ask-sonner,break-ui,choreograph,emil-design-eng,find-animation-opportunities,gestures,improve-animations,learn-taste,mobile-native,pick-ui-library,prototype,remove-animations,review-animations,write-swift}"
+    ]
+   }
+  },
+  {
+   "id": "jakub-skills",
+   "depot": "jakubkrehel/skills (copie d'OpenBot, CopilotKit/OpenBot)",
+   "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+   "licence": "MIT",
+   "fichier_licence": ".claude/skills/JAKUB-SKILLS-LICENSE",
+   "clone": "CopilotKit_OpenBot",
+   "commit_clone": "ab684e5906b680096d8eff99153ef893d1b8409e",
+   "plugins": {
+    "interface": [
+     ".claude/skills/{better-accessibility,better-colors,better-interface,better-layout,better-motion,better-typography,better-ui,better-writing,interface-review}"
+    ]
+   }
+  },
+  {
+   "id": "editonny",
+   "depot": "soumatheusgomes/editonny",
+   "commit": "49714f2fba6eafb76b903376e1fe9f50b685506a",
+   "licence": "MIT",
+   "fichier_licence": "LICENSE.md",
+   "ignorer": [
+    "visuals/library/"
+   ],
+   "plugins": {
+    "video": [
+     "skills/editonny"
+    ]
+   }
+  },
+  {
+   "id": "leanrea",
+   "depot": "aicodeking/leanrea",
+   "commit": "09ba4aa0217f82cd880f855a60b877f59f39b22b",
+   "licence": "MIT",
+   "plugins": {
+    "retro-ingenierie": [
+     "leanrea"
+    ]
+   }
+  },
+  {
+   "id": "learnharness",
+   "depot": "amosblomqvist/learnharness",
+   "commit": "b9a6c3defde6ed491fd6d8cb08d29c1dc9672a83",
+   "licence": "AGPL-3.0-only",
+   "plugins": {
+    "apprentissage": [
+     "skills/learnharness",
+     "skills/learnharness-plugins"
+    ]
+   }
+  },
+  {
+   "id": "knowledge-work-plugins",
+   "depot": "anthropics/knowledge-work-plugins",
+   "commit": "93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6",
+   "licence": "Apache-2.0",
+   "plugins": {
+    "metier-{x}": [
+     "{customer-support,data,design,engineering,enterprise-search,finance,human-resources,legal,marketing,operations,product-management,productivity,sales,small-business}/skills/*"
+    ]
+   }
+  },
+  {
+   "id": "headcount",
+   "depot": "cbrock84/headcount",
+   "commit": "c2566d47fdf7392ca24cc7fb4aee4a7197a0d0e8",
+   "licence": "MIT",
+   "plugins": {
+    "entreprise-{x}": [
+     "plugins/*/skills/*",
+     "verticals/*/skills/*"
+    ]
+   }
+  },
+  {
+   "id": "adobe-skills",
+   "depot": "adobe/skills",
+   "commit": "1f20da4eccbd226a10db902a61009c7203a96ee9",
+   "licence": "Apache-2.0",
+   "plugins": {
+    "adobe-{x}": [
+     "plugins/*/**/SKILL.md"
+    ]
+   }
+  },
+  {
+   "id": "terminal-skills",
+   "depot": "TerminalSkills/skills",
+   "commit": "42289059901710441bfa8081c08c3a9f36b93f9c",
+   "licence": "Apache-2.0",
+   "par_categorie": {
+    "prefixe": "outils-",
+    "motif": "skills/*"
+   }
+  }
+ ],
+ "modeles": [
+  {
+   "id": "game-studios",
+   "depot": "Donchitos/Claude-Code-Game-Studios",
+   "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+   "licence": "MIT",
+   "copier": [
+    ".claude",
+    "CLAUDE.md",
+    "LICENSE",
+    "README.md",
+    "project.yaml"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "metier-operations",
+  "version": "1.0.0",
+  "description": "Opérations : documentation de processus, procédures, rapports d'avancement, fournisseurs, gestion du changement.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

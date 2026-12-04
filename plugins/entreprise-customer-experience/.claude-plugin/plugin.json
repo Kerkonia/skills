@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-customer-experience",
+  "version": "1.0.0",
+  "description": "Expérience client : parcours, satisfaction, fidélisation (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "metier-enterprise-search",
+  "version": "1.0.0",
+  "description": "Recherche dans les outils de l'entreprise : synthèse de sources, résumés, retrouver une information.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

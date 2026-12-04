@@ -1,0 +1,9 @@
+{
+  "name": "metier-human-resources",
+  "version": "1.0.0",
+  "description": "Ressources humaines : recrutement, entretiens, intégration, rémunération, politiques, revues de performance.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "metier-finance",
+  "version": "1.0.0",
+  "description": "Finance : clôture, rapprochements, écritures, états financiers, écarts, audit.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

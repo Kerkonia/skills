@@ -1,0 +1,9 @@
+{
+  "name": "outils-documents",
+  "version": "1.0.0",
+  "description": "Documents (TerminalSkills) : PDF, Word, tableurs, présentations.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

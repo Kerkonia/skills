@@ -1,0 +1,9 @@
+{
+  "name": "adobe-aem",
+  "version": "1.0.0",
+  "description": "Produits Adobe (aem) : skills officiels d'Adobe.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

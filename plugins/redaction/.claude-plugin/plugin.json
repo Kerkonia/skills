@@ -1,0 +1,9 @@
+{
+  "name": "redaction",
+  "version": "1.0.0",
+  "description": "Écrire et illustrer : schémas HTML et SVG (diagram-design), anglais technique simplifié ASD-STE100 (ste80-humanizer), transformer un livre ou une documentation en skill (book-to-skill).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

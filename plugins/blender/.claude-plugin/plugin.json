@@ -1,0 +1,9 @@
+{
+  "name": "blender",
+  "version": "1.0.0",
+  "description": "Blender en ligne de commande : modélisation, matériaux, éclairage, squelette, animation, rendu et export.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

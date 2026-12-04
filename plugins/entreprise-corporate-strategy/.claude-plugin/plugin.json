@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-corporate-strategy",
+  "version": "1.0.0",
+  "description": "Stratégie d'entreprise : analyse de marché, concurrence, plans stratégiques (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "entreprise-security",
+  "version": "1.0.0",
+  "description": "Sécurité : revue de sécurité, menaces, conformité, réponse à incident (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

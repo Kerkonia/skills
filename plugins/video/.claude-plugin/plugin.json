@@ -1,0 +1,9 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "Montage vidéo local par la conversation (editonny) : découpe, sous-titres, recadrage, musique, export.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}
