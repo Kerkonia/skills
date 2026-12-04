@@ -54,15 +54,19 @@ def folders(root: Path, pattern: str):
 def copy(src: Path, dst: Path, ignore=()):
     if dst.exists():
         shutil.rmtree(dst)
+    real = src.resolve()
     for f in src.rglob('*'):
         rel = f.relative_to(src).as_posix()
+        # A link in a third-party repository could point at a file of this machine: links are never followed
+        if f.is_symlink() or not f.resolve().is_relative_to(real):
+            continue
         if any(part in IGNORED for part in f.relative_to(src).parts) or not f.is_file() or rel.startswith(tuple(ignore)):
             continue
         if f.suffix.lower() in MEDIA or f.stat().st_size > MAX_SIZE:
             continue
         target = dst / f.relative_to(src)
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(f, target)
+        shutil.copy2(f, target, follow_symlinks=False)
 
 
 def main(clones: Path):
@@ -96,8 +100,8 @@ def main(clones: Path):
             (f for f in sorted(root.iterdir()) if f.is_file() and re.match(r'(?i)licen[cs]e', f.name)), None)
         if 'declared_license' in s:
             (HERE / 'licenses' / f'{s["id"]}.txt').write_text(s['declared_license'] + '\n')
-        elif lic is None:
-            sys.exit(f'{s["id"]}: no license file found')
+        elif lic is None or lic.is_symlink() or not lic.resolve().is_relative_to(root.resolve()):
+            sys.exit(f'{s["id"]}: no license file found inside the repository')
         else:
             shutil.copy2(lic, HERE / 'licenses' / f'{s["id"]}.txt')
         excluded = set(s.get('exclude', []))
@@ -126,9 +130,9 @@ def main(clones: Path):
             src = root / path
             if src.is_dir():
                 copy(src, target / path)
-            elif src.is_file():
+            elif src.is_file() and not src.is_symlink():
                 target.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(src, target / path)
+                shutil.copy2(src, target / path, follow_symlinks=False)
         print(f'template {t["id"]} copied')
 
     market = {
