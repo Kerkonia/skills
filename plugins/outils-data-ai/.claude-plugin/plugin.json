@@ -1,9 +1,0 @@
-{
-  "name": "outils-data-ai",
-  "version": "1.0.0",
-  "description": "Données et IA (TerminalSkills) : modèles, RAG, agents, bases vectorielles, analyse.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

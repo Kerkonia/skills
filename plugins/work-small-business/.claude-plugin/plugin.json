@@ -1,0 +1,9 @@
+{
+  "name": "work-small-business",
+  "version": "1.0.0",
+  "description": "Small business: cash flow, quotes, invoices, hiring, local marketing, administration.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,9 +1,0 @@
-{
-  "name": "outils-business",
-  "version": "1.0.0",
-  "description": "Métier (TerminalSkills) : CRM, facturation, ventes, gestion.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

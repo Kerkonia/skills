@@ -1,0 +1,9 @@
+{
+  "name": "learning",
+  "version": "1.0.0",
+  "description": "Learn a subject step by step: measure what you know, plan, lessons and practice that adapt (learnharness). AGPL-3.0 license.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "AGPL-3.0-only"
+}

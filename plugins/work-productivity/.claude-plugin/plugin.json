@@ -1,0 +1,9 @@
+{
+  "name": "work-productivity",
+  "version": "1.0.0",
+  "description": "Productivity: tasks, working memory, planning the day.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

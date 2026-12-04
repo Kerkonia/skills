@@ -1,0 +1,9 @@
+{
+  "name": "company-product",
+  "version": "1.0.0",
+  "description": "Product: discovery, specs, roadmap (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

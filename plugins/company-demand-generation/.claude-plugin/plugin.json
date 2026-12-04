@@ -1,0 +1,9 @@
+{
+  "name": "company-demand-generation",
+  "version": "1.0.0",
+  "description": "Demand generation: campaigns, leads, conversion (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

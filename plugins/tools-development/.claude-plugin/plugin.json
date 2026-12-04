@@ -1,0 +1,9 @@
+{
+  "name": "tools-development",
+  "version": "1.0.0",
+  "description": "Development tools (TerminalSkills): languages, frameworks, libraries, APIs.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

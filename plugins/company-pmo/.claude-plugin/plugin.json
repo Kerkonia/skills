@@ -1,0 +1,9 @@
+{
+  "name": "company-pmo",
+  "version": "1.0.0",
+  "description": "Project management office: planning, risks, committees, portfolio (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

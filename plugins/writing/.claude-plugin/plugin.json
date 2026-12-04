@@ -1,0 +1,9 @@
+{
+  "name": "writing",
+  "version": "1.0.0",
+  "description": "Write and illustrate: HTML and SVG diagrams (diagram-design), Simplified Technical English ASD-STE100 (ste80-humanizer), turn a book or documentation into a skill (book-to-skill).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "work-marketing",
+  "version": "1.0.0",
+  "description": "Marketing: campaign plan, content, SEO, brand review, performance analysis.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

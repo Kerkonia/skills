@@ -1,0 +1,9 @@
+{
+  "name": "company-customer-experience",
+  "version": "1.0.0",
+  "description": "Customer experience: journeys, satisfaction, retention (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

@@ -1,7 +1,7 @@
 {
   "name": "video",
   "version": "1.0.0",
-  "description": "Montage vidéo local par la conversation (editonny) : découpe, sous-titres, recadrage, musique, export.",
+  "description": "Local video editing through conversation (editonny): cuts, captions, reframing, music, export.",
   "author": {
     "name": "Kerkonia"
   },

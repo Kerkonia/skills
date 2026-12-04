@@ -1,9 +1,0 @@
-{
-  "name": "retro-ingenierie",
-  "version": "1.0.0",
-  "description": "Comprendre le fonctionnement d'une application, d'une API ou d'un binaire à partir de ce qu'on observe (leanrea), sans serveur MCP.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "MIT"
-}

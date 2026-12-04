@@ -1,0 +1,9 @@
+{
+  "name": "reverse-engineering",
+  "version": "1.0.0",
+  "description": "Understand how an app, an API or a binary works from what you can observe (leanrea), with no MCP server.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

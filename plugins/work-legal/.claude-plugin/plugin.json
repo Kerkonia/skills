@@ -1,0 +1,9 @@
+{
+  "name": "work-legal",
+  "version": "1.0.0",
+  "description": "Legal: contract review, compliance, NDA, canned responses, risk tracking.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,9 +1,0 @@
-{
-  "name": "metier-customer-support",
-  "version": "1.0.0",
-  "description": "Support client : tri des demandes, réponses, articles d'aide, escalades.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

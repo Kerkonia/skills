@@ -1,0 +1,9 @@
+{
+  "name": "tools-content",
+  "version": "1.0.0",
+  "description": "Content (TerminalSkills): writing, social media, video, audio.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

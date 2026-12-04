@@ -1,9 +1,0 @@
-{
-  "name": "apprentissage",
-  "version": "1.0.0",
-  "description": "Apprendre un sujet pas à pas : mesure de ce qu'on sait, plan, leçons et exercices adaptés (learnharness). Licence AGPL-3.0.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "AGPL-3.0-only"
-}

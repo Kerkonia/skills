@@ -1,7 +1,7 @@
 {
   "name": "symfony",
   "version": "1.0.0",
-  "description": "Symfony, Doctrine, API Platform, Messenger, Scheduler, cache, sécurité (voters), formulaires, tests PHPUnit, Pest et Panther, architecture (CQRS, ports et adaptateurs) : versions exactes de Symfony 6.4 à 8.",
+  "description": "Symfony, Doctrine, API Platform, Messenger, Scheduler, cache, security (voters), forms, PHPUnit, Pest and Panther tests, architecture (CQRS, ports and adapters): exact versions from Symfony 6.4 to 8.",
   "author": {
     "name": "Kerkonia"
   },

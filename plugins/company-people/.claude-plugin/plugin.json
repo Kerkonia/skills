@@ -1,0 +1,9 @@
+{
+  "name": "company-people",
+  "version": "1.0.0",
+  "description": "People: recruiting, careers, culture (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

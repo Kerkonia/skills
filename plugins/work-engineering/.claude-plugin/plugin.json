@@ -1,0 +1,9 @@
+{
+  "name": "work-engineering",
+  "version": "1.0.0",
+  "description": "Engineering: architecture, system design, code review, incident response, deployment, tech debt, testing, documentation.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

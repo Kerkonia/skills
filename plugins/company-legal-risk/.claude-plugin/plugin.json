@@ -1,0 +1,9 @@
+{
+  "name": "company-legal-risk",
+  "version": "1.0.0",
+  "description": "Legal and risk: contracts, compliance, risk management (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

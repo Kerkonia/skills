@@ -1,0 +1,9 @@
+{
+  "name": "tools-business",
+  "version": "1.0.0",
+  "description": "Business (TerminalSkills): CRM, billing, sales, management.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

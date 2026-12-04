@@ -1,7 +1,7 @@
 {
   "name": "interface",
   "version": "1.0.0",
-  "description": "Interfaces soignées : animation, mise en page, couleurs, typographie, accessibilité, relecture d'écran (skills d'Emil Kowalski et de Jakub Krehel), figures isométriques explicatives (anatomy).",
+  "description": "Polished interfaces: animation, layout, colour, typography, accessibility, screen review (skills by Emil Kowalski and Jakub Krehel), explanatory isometric figures (anatomy).",
   "author": {
     "name": "Kerkonia"
   },

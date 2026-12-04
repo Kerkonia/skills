@@ -1,0 +1,9 @@
+{
+  "name": "company-it-operations",
+  "version": "1.0.0",
+  "description": "IT operations: monitoring, incidents, assets, backups (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

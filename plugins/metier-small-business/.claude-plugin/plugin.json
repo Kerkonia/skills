@@ -1,9 +1,0 @@
-{
-  "name": "metier-small-business",
-  "version": "1.0.0",
-  "description": "Petite entreprise : trésorerie, devis, factures, recrutement, marketing local, administration.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

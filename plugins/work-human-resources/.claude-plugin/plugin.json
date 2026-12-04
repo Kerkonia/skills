@@ -1,0 +1,9 @@
+{
+  "name": "work-human-resources",
+  "version": "1.0.0",
+  "description": "Human resources: recruiting, interviews, onboarding, compensation, policies, performance reviews.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "company-finance",
+  "version": "1.0.0",
+  "description": "Corporate finance: budget, forecasts, controlling (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

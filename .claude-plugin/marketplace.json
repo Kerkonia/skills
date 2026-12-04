@@ -4,308 +4,308 @@
     "name": "Kerkonia"
   },
   "metadata": {
-    "description": "Skills publics de Kerkonia, regroupés par thème : chaque projet installe les seuls plugins dont il a besoin."
+    "description": "Public skills of Kerkonia, grouped by theme: each project installs only the plugins it needs."
   },
   "plugins": [
     {
       "name": "adobe-aem",
       "source": "./plugins/adobe-aem",
-      "description": "Produits Adobe (aem) : skills officiels d'Adobe."
+      "description": "Adobe products (aem): official skills by Adobe."
     },
     {
       "name": "adobe-analytics",
       "source": "./plugins/adobe-analytics",
-      "description": "Produits Adobe (analytics) : skills officiels d'Adobe."
+      "description": "Adobe products (analytics): official skills by Adobe."
     },
     {
       "name": "adobe-app-builder",
       "source": "./plugins/adobe-app-builder",
-      "description": "Produits Adobe (app-builder) : skills officiels d'Adobe."
+      "description": "Adobe products (app-builder): official skills by Adobe."
     },
     {
       "name": "adobe-cja",
       "source": "./plugins/adobe-cja",
-      "description": "Produits Adobe (cja) : skills officiels d'Adobe."
+      "description": "Adobe products (cja): official skills by Adobe."
     },
     {
       "name": "adobe-commerce",
       "source": "./plugins/adobe-commerce",
-      "description": "Produits Adobe (commerce) : skills officiels d'Adobe."
+      "description": "Adobe products (commerce): official skills by Adobe."
     },
     {
       "name": "adobe-creative-cloud",
       "source": "./plugins/adobe-creative-cloud",
-      "description": "Produits Adobe (creative-cloud) : skills officiels d'Adobe."
+      "description": "Adobe products (creative-cloud): official skills by Adobe."
     },
     {
       "name": "adobe-for-developers",
       "source": "./plugins/adobe-for-developers",
-      "description": "Produits Adobe (for-developers) : skills officiels d'Adobe."
+      "description": "Adobe products (for-developers): official skills by Adobe."
     },
     {
       "name": "adobe-semrush",
       "source": "./plugins/adobe-semrush",
-      "description": "Produits Adobe (semrush) : skills officiels d'Adobe."
+      "description": "Adobe products (semrush): official skills by Adobe."
     },
     {
       "name": "adobe-stardust",
       "source": "./plugins/adobe-stardust",
-      "description": "Produits Adobe (stardust) : skills officiels d'Adobe."
+      "description": "Adobe products (stardust): official skills by Adobe."
     },
     {
       "name": "adobe-web",
       "source": "./plugins/adobe-web",
-      "description": "Produits Adobe (web) : skills officiels d'Adobe."
+      "description": "Adobe products (web): official skills by Adobe."
     },
     {
       "name": "adobe-workfront",
       "source": "./plugins/adobe-workfront",
-      "description": "Produits Adobe (workfront) : skills officiels d'Adobe."
-    },
-    {
-      "name": "apprentissage",
-      "source": "./plugins/apprentissage",
-      "description": "Apprendre un sujet pas à pas : mesure de ce qu'on sait, plan, leçons et exercices adaptés (learnharness). Licence AGPL-3.0."
+      "description": "Adobe products (workfront): official skills by Adobe."
     },
     {
       "name": "blender",
       "source": "./plugins/blender",
-      "description": "Blender en ligne de commande : modélisation, matériaux, éclairage, squelette, animation, rendu et export."
+      "description": "Blender from the command line: modelling, materials, lighting, rigging, animation, rendering and export."
     },
     {
-      "name": "entreprise-corporate-strategy",
-      "source": "./plugins/entreprise-corporate-strategy",
-      "description": "Stratégie d'entreprise : analyse de marché, concurrence, plans stratégiques (headcount)."
+      "name": "company-corporate-strategy",
+      "source": "./plugins/company-corporate-strategy",
+      "description": "Corporate strategy: market analysis, competition, strategic plans (headcount)."
     },
     {
-      "name": "entreprise-customer-experience",
-      "source": "./plugins/entreprise-customer-experience",
-      "description": "Expérience client : parcours, satisfaction, fidélisation (headcount)."
+      "name": "company-customer-experience",
+      "source": "./plugins/company-customer-experience",
+      "description": "Customer experience: journeys, satisfaction, retention (headcount)."
     },
     {
-      "name": "entreprise-data-analytics",
-      "source": "./plugins/entreprise-data-analytics",
-      "description": "Analyse de données : indicateurs, tableaux de bord, études (headcount)."
+      "name": "company-data-analytics",
+      "source": "./plugins/company-data-analytics",
+      "description": "Data analytics: metrics, dashboards, studies (headcount)."
     },
     {
-      "name": "entreprise-demand-generation",
-      "source": "./plugins/entreprise-demand-generation",
-      "description": "Génération de la demande : campagnes, prospects, conversion (headcount)."
+      "name": "company-demand-generation",
+      "source": "./plugins/company-demand-generation",
+      "description": "Demand generation: campaigns, leads, conversion (headcount)."
     },
     {
-      "name": "entreprise-executive",
-      "source": "./plugins/entreprise-executive",
-      "description": "Direction générale : décisions, comités, communication de dirigeant (headcount)."
+      "name": "company-executive",
+      "source": "./plugins/company-executive",
+      "description": "Executive office: decisions, committees, leadership communication (headcount)."
     },
     {
-      "name": "entreprise-finance",
-      "source": "./plugins/entreprise-finance",
-      "description": "Finance d'entreprise : budget, prévisions, contrôle de gestion (headcount)."
+      "name": "company-finance",
+      "source": "./plugins/company-finance",
+      "description": "Corporate finance: budget, forecasts, controlling (headcount)."
     },
     {
-      "name": "entreprise-it-operations",
-      "source": "./plugins/entreprise-it-operations",
-      "description": "Exploitation informatique : supervision, incidents, parc, sauvegardes (headcount)."
+      "name": "company-it-operations",
+      "source": "./plugins/company-it-operations",
+      "description": "IT operations: monitoring, incidents, assets, backups (headcount)."
     },
     {
-      "name": "entreprise-legal-risk",
-      "source": "./plugins/entreprise-legal-risk",
-      "description": "Juridique et risques : contrats, conformité, gestion des risques (headcount)."
+      "name": "company-legal-risk",
+      "source": "./plugins/company-legal-risk",
+      "description": "Legal and risk: contracts, compliance, risk management (headcount)."
     },
     {
-      "name": "entreprise-marketing",
-      "source": "./plugins/entreprise-marketing",
-      "description": "Marketing : marque, contenus, réseaux sociaux, référencement (headcount)."
+      "name": "company-marketing",
+      "source": "./plugins/company-marketing",
+      "description": "Marketing: brand, content, social media, SEO (headcount)."
     },
     {
-      "name": "entreprise-operations",
-      "source": "./plugins/entreprise-operations",
-      "description": "Opérations : processus, qualité, chaîne d'approvisionnement (headcount)."
+      "name": "company-operations",
+      "source": "./plugins/company-operations",
+      "description": "Operations: processes, quality, supply chain (headcount)."
     },
     {
-      "name": "entreprise-people",
-      "source": "./plugins/entreprise-people",
-      "description": "Ressources humaines : recrutement, carrière, culture (headcount)."
+      "name": "company-people",
+      "source": "./plugins/company-people",
+      "description": "People: recruiting, careers, culture (headcount)."
     },
     {
-      "name": "entreprise-pmo",
-      "source": "./plugins/entreprise-pmo",
-      "description": "Gestion de projets : planning, risques, comités, portefeuille (headcount)."
+      "name": "company-pmo",
+      "source": "./plugins/company-pmo",
+      "description": "Project management office: planning, risks, committees, portfolio (headcount)."
     },
     {
-      "name": "entreprise-product",
-      "source": "./plugins/entreprise-product",
-      "description": "Produit : découverte, spécifications, feuille de route (headcount)."
+      "name": "company-product",
+      "source": "./plugins/company-product",
+      "description": "Product: discovery, specs, roadmap (headcount)."
     },
     {
-      "name": "entreprise-revenue",
-      "source": "./plugins/entreprise-revenue",
-      "description": "Revenus : ventes, tarification, prévisions commerciales (headcount)."
+      "name": "company-revenue",
+      "source": "./plugins/company-revenue",
+      "description": "Revenue: sales, pricing, sales forecasts (headcount)."
     },
     {
-      "name": "entreprise-security",
-      "source": "./plugins/entreprise-security",
-      "description": "Sécurité : revue de sécurité, menaces, conformité, réponse à incident (headcount)."
+      "name": "company-security",
+      "source": "./plugins/company-security",
+      "description": "Security: security review, threats, compliance, incident response (headcount)."
     },
     {
-      "name": "entreprise-technology",
-      "source": "./plugins/entreprise-technology",
-      "description": "Technologie : architecture, développement, revue de code, infrastructure (headcount)."
+      "name": "company-technology",
+      "source": "./plugins/company-technology",
+      "description": "Technology: architecture, development, code review, infrastructure (headcount)."
     },
     {
       "name": "interface",
       "source": "./plugins/interface",
-      "description": "Interfaces soignées : animation, mise en page, couleurs, typographie, accessibilité, relecture d'écran (skills d'Emil Kowalski et de Jakub Krehel), figures isométriques explicatives (anatomy)."
+      "description": "Polished interfaces: animation, layout, colour, typography, accessibility, screen review (skills by Emil Kowalski and Jakub Krehel), explanatory isometric figures (anatomy)."
     },
     {
-      "name": "methode",
-      "source": "./plugins/methode",
-      "description": "Méthode de développement (obra/superpowers) : remue-méninges, plans, exécution par sous-agents, débogage systématique, tests d'abord, vérification avant de dire « fini », relectures de code, branches."
+      "name": "learning",
+      "source": "./plugins/learning",
+      "description": "Learn a subject step by step: measure what you know, plan, lessons and practice that adapt (learnharness). AGPL-3.0 license."
     },
     {
-      "name": "metier-customer-support",
-      "source": "./plugins/metier-customer-support",
-      "description": "Support client : tri des demandes, réponses, articles d'aide, escalades."
-    },
-    {
-      "name": "metier-data",
-      "source": "./plugins/metier-data",
-      "description": "Données : requêtes SQL, exploration, graphiques, tableaux de bord, contrôle des données, statistiques."
-    },
-    {
-      "name": "metier-design",
-      "source": "./plugins/metier-design",
-      "description": "Design produit : critique, système de design, recherche utilisateur, accessibilité, transmission aux développeurs."
-    },
-    {
-      "name": "metier-engineering",
-      "source": "./plugins/metier-engineering",
-      "description": "Ingénierie : architecture, conception de système, revue de code, gestion d'incident, déploiement, dette technique, tests, documentation."
-    },
-    {
-      "name": "metier-enterprise-search",
-      "source": "./plugins/metier-enterprise-search",
-      "description": "Recherche dans les outils de l'entreprise : synthèse de sources, résumés, retrouver une information."
-    },
-    {
-      "name": "metier-finance",
-      "source": "./plugins/metier-finance",
-      "description": "Finance : clôture, rapprochements, écritures, états financiers, écarts, audit."
-    },
-    {
-      "name": "metier-human-resources",
-      "source": "./plugins/metier-human-resources",
-      "description": "Ressources humaines : recrutement, entretiens, intégration, rémunération, politiques, revues de performance."
-    },
-    {
-      "name": "metier-legal",
-      "source": "./plugins/metier-legal",
-      "description": "Juridique : relecture de contrat, conformité, NDA, réponses types, suivi des risques."
-    },
-    {
-      "name": "metier-marketing",
-      "source": "./plugins/metier-marketing",
-      "description": "Marketing : plan de campagne, contenus, référencement, relecture de marque, analyse de performance."
-    },
-    {
-      "name": "metier-operations",
-      "source": "./plugins/metier-operations",
-      "description": "Opérations : documentation de processus, procédures, rapports d'avancement, fournisseurs, gestion du changement."
-    },
-    {
-      "name": "metier-product-management",
-      "source": "./plugins/metier-product-management",
-      "description": "Gestion de produit : spécifications, feuille de route, priorisation, synthèse des retours, notes de version."
-    },
-    {
-      "name": "metier-productivity",
-      "source": "./plugins/metier-productivity",
-      "description": "Productivité : tâches, mémoire de travail, organisation de la journée."
-    },
-    {
-      "name": "metier-sales",
-      "source": "./plugins/metier-sales",
-      "description": "Ventes : recherche de compte, préparation de rendez-vous, revue d'affaire, prospection, bilan du jour."
-    },
-    {
-      "name": "metier-small-business",
-      "source": "./plugins/metier-small-business",
-      "description": "Petite entreprise : trésorerie, devis, factures, recrutement, marketing local, administration."
-    },
-    {
-      "name": "outils-automation",
-      "source": "./plugins/outils-automation",
-      "description": "Automatisation (TerminalSkills) : n8n, scripts, robots, planification."
-    },
-    {
-      "name": "outils-business",
-      "source": "./plugins/outils-business",
-      "description": "Métier (TerminalSkills) : CRM, facturation, ventes, gestion."
-    },
-    {
-      "name": "outils-content",
-      "source": "./plugins/outils-content",
-      "description": "Contenu (TerminalSkills) : rédaction, réseaux sociaux, vidéo, audio."
-    },
-    {
-      "name": "outils-data-ai",
-      "source": "./plugins/outils-data-ai",
-      "description": "Données et IA (TerminalSkills) : modèles, RAG, agents, bases vectorielles, analyse."
-    },
-    {
-      "name": "outils-design",
-      "source": "./plugins/outils-design",
-      "description": "Design (TerminalSkills) : maquettes, images, 3D, interfaces."
-    },
-    {
-      "name": "outils-development",
-      "source": "./plugins/outils-development",
-      "description": "Outils de développement (TerminalSkills) : langages, cadriciels, bibliothèques, API."
-    },
-    {
-      "name": "outils-devops",
-      "source": "./plugins/outils-devops",
-      "description": "DevOps (TerminalSkills) : conteneurs, déploiement, serveurs, supervision, réseau."
-    },
-    {
-      "name": "outils-documents",
-      "source": "./plugins/outils-documents",
-      "description": "Documents (TerminalSkills) : PDF, Word, tableurs, présentations."
-    },
-    {
-      "name": "outils-productivity",
-      "source": "./plugins/outils-productivity",
-      "description": "Productivité (TerminalSkills) : notes, agendas, tâches."
-    },
-    {
-      "name": "outils-research",
-      "source": "./plugins/outils-research",
-      "description": "Recherche (TerminalSkills) : veille, sources, synthèse."
+      "name": "method",
+      "source": "./plugins/method",
+      "description": "Development method (obra/superpowers): brainstorming, plans, execution with subagents, systematic debugging, tests first, verification before saying \"done\", code reviews, branches."
     },
     {
       "name": "php",
       "source": "./plugins/php",
-      "description": "PHP et Symfony au quotidien, en français (Efficience IT) : revue, tests, PHPStan, refactorisation, DTO, CRUD, commandes, Messenger, API Platform, Twig, fixtures, Docker, CI, sécurité, performance, montée de version, plan, débogage, accueil d'un nouvel arrivant."
+      "description": "Everyday PHP and Symfony, written in French (Efficience IT): review, tests, PHPStan, refactoring, DTO, CRUD, commands, Messenger, API Platform, Twig, fixtures, Docker, CI, security, performance, upgrades, planning, debugging, onboarding."
     },
     {
-      "name": "redaction",
-      "source": "./plugins/redaction",
-      "description": "Écrire et illustrer : schémas HTML et SVG (diagram-design), anglais technique simplifié ASD-STE100 (ste80-humanizer), transformer un livre ou une documentation en skill (book-to-skill)."
-    },
-    {
-      "name": "retro-ingenierie",
-      "source": "./plugins/retro-ingenierie",
-      "description": "Comprendre le fonctionnement d'une application, d'une API ou d'un binaire à partir de ce qu'on observe (leanrea), sans serveur MCP."
+      "name": "reverse-engineering",
+      "source": "./plugins/reverse-engineering",
+      "description": "Understand how an app, an API or a binary works from what you can observe (leanrea), with no MCP server."
     },
     {
       "name": "symfony",
       "source": "./plugins/symfony",
-      "description": "Symfony, Doctrine, API Platform, Messenger, Scheduler, cache, sécurité (voters), formulaires, tests PHPUnit, Pest et Panther, architecture (CQRS, ports et adaptateurs) : versions exactes de Symfony 6.4 à 8."
+      "description": "Symfony, Doctrine, API Platform, Messenger, Scheduler, cache, security (voters), forms, PHPUnit, Pest and Panther tests, architecture (CQRS, ports and adapters): exact versions from Symfony 6.4 to 8."
+    },
+    {
+      "name": "tools-automation",
+      "source": "./plugins/tools-automation",
+      "description": "Automation (TerminalSkills): n8n, scripts, bots, scheduling."
+    },
+    {
+      "name": "tools-business",
+      "source": "./plugins/tools-business",
+      "description": "Business (TerminalSkills): CRM, billing, sales, management."
+    },
+    {
+      "name": "tools-content",
+      "source": "./plugins/tools-content",
+      "description": "Content (TerminalSkills): writing, social media, video, audio."
+    },
+    {
+      "name": "tools-data-ai",
+      "source": "./plugins/tools-data-ai",
+      "description": "Data and AI (TerminalSkills): models, RAG, agents, vector stores, analysis."
+    },
+    {
+      "name": "tools-design",
+      "source": "./plugins/tools-design",
+      "description": "Design (TerminalSkills): mockups, images, 3D, interfaces."
+    },
+    {
+      "name": "tools-development",
+      "source": "./plugins/tools-development",
+      "description": "Development tools (TerminalSkills): languages, frameworks, libraries, APIs."
+    },
+    {
+      "name": "tools-devops",
+      "source": "./plugins/tools-devops",
+      "description": "DevOps (TerminalSkills): containers, deployment, servers, monitoring, networking."
+    },
+    {
+      "name": "tools-documents",
+      "source": "./plugins/tools-documents",
+      "description": "Documents (TerminalSkills): PDF, Word, spreadsheets, presentations."
+    },
+    {
+      "name": "tools-productivity",
+      "source": "./plugins/tools-productivity",
+      "description": "Productivity (TerminalSkills): notes, calendars, tasks."
+    },
+    {
+      "name": "tools-research",
+      "source": "./plugins/tools-research",
+      "description": "Research (TerminalSkills): monitoring, sources, synthesis."
     },
     {
       "name": "video",
       "source": "./plugins/video",
-      "description": "Montage vidéo local par la conversation (editonny) : découpe, sous-titres, recadrage, musique, export."
+      "description": "Local video editing through conversation (editonny): cuts, captions, reframing, music, export."
+    },
+    {
+      "name": "work-customer-support",
+      "source": "./plugins/work-customer-support",
+      "description": "Customer support: ticket triage, replies, help articles, escalations."
+    },
+    {
+      "name": "work-data",
+      "source": "./plugins/work-data",
+      "description": "Data: SQL queries, exploration, charts, dashboards, data validation, statistics."
+    },
+    {
+      "name": "work-design",
+      "source": "./plugins/work-design",
+      "description": "Product design: critique, design system, user research, accessibility, developer handoff."
+    },
+    {
+      "name": "work-engineering",
+      "source": "./plugins/work-engineering",
+      "description": "Engineering: architecture, system design, code review, incident response, deployment, tech debt, testing, documentation."
+    },
+    {
+      "name": "work-enterprise-search",
+      "source": "./plugins/work-enterprise-search",
+      "description": "Search across company tools: synthesis of sources, summaries, finding information."
+    },
+    {
+      "name": "work-finance",
+      "source": "./plugins/work-finance",
+      "description": "Finance: close, reconciliations, journal entries, financial statements, variance, audit."
+    },
+    {
+      "name": "work-human-resources",
+      "source": "./plugins/work-human-resources",
+      "description": "Human resources: recruiting, interviews, onboarding, compensation, policies, performance reviews."
+    },
+    {
+      "name": "work-legal",
+      "source": "./plugins/work-legal",
+      "description": "Legal: contract review, compliance, NDA, canned responses, risk tracking."
+    },
+    {
+      "name": "work-marketing",
+      "source": "./plugins/work-marketing",
+      "description": "Marketing: campaign plan, content, SEO, brand review, performance analysis."
+    },
+    {
+      "name": "work-operations",
+      "source": "./plugins/work-operations",
+      "description": "Operations: process documentation, runbooks, status reports, vendors, change management."
+    },
+    {
+      "name": "work-product-management",
+      "source": "./plugins/work-product-management",
+      "description": "Product management: specs, roadmap, prioritization, feedback synthesis, release notes."
+    },
+    {
+      "name": "work-productivity",
+      "source": "./plugins/work-productivity",
+      "description": "Productivity: tasks, working memory, planning the day."
+    },
+    {
+      "name": "work-sales",
+      "source": "./plugins/work-sales",
+      "description": "Sales: account research, call preparation, deal review, prospecting, daily briefing."
+    },
+    {
+      "name": "work-small-business",
+      "source": "./plugins/work-small-business",
+      "description": "Small business: cash flow, quotes, invoices, hiring, local marketing, administration."
+    },
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Write and illustrate: HTML and SVG diagrams (diagram-design), Simplified Technical English ASD-STE100 (ste80-humanizer), turn a book or documentation into a skill (book-to-skill)."
     }
   ]
 }

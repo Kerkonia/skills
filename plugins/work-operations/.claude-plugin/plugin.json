@@ -1,0 +1,9 @@
+{
+  "name": "work-operations",
+  "version": "1.0.0",
+  "description": "Operations: process documentation, runbooks, status reports, vendors, change management.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

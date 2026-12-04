@@ -1,0 +1,9 @@
+{
+  "name": "tools-research",
+  "version": "1.0.0",
+  "description": "Research (TerminalSkills): monitoring, sources, synthesis.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

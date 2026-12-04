@@ -1,9 +1,0 @@
-{
-  "name": "entreprise-operations",
-  "version": "1.0.0",
-  "description": "Opérations : processus, qualité, chaîne d'approvisionnement (headcount).",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "MIT"
-}

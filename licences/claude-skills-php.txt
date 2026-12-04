@@ -1,1 +1,0 @@
-Le dépôt efficience-it/claude-skills-php n'a pas de fichier LICENSE. Son README déclare, section « Licence » : MIT. Maintenu par Efficience IT (https://www.itefficience.com).

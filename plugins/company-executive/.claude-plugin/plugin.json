@@ -1,0 +1,9 @@
+{
+  "name": "company-executive",
+  "version": "1.0.0",
+  "description": "Executive office: decisions, committees, leadership communication (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

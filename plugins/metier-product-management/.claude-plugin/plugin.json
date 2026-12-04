@@ -1,9 +1,0 @@
-{
-  "name": "metier-product-management",
-  "version": "1.0.0",
-  "description": "Gestion de produit : spécifications, feuille de route, priorisation, synthèse des retours, notes de version.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

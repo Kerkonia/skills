@@ -1,0 +1,1 @@
+The repository efficience-it/claude-skills-php has no LICENSE file. Its README states, under "Licence": MIT. Maintained by Efficience IT (https://www.itefficience.com).

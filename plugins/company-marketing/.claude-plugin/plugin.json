@@ -1,0 +1,9 @@
+{
+  "name": "company-marketing",
+  "version": "1.0.0",
+  "description": "Marketing: brand, content, social media, SEO (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

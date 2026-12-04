@@ -1,0 +1,9 @@
+{
+  "name": "company-revenue",
+  "version": "1.0.0",
+  "description": "Revenue: sales, pricing, sales forecasts (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

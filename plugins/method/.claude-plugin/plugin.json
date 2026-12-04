@@ -1,0 +1,9 @@
+{
+  "name": "method",
+  "version": "1.0.0",
+  "description": "Development method (obra/superpowers): brainstorming, plans, execution with subagents, systematic debugging, tests first, verification before saying \"done\", code reviews, branches.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

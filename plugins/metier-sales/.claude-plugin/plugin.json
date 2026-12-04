@@ -1,9 +1,0 @@
-{
-  "name": "metier-sales",
-  "version": "1.0.0",
-  "description": "Ventes : recherche de compte, préparation de rendez-vous, revue d'affaire, prospection, bilan du jour.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

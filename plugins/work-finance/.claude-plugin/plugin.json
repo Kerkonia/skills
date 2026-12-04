@@ -1,0 +1,9 @@
+{
+  "name": "work-finance",
+  "version": "1.0.0",
+  "description": "Finance: close, reconciliations, journal entries, financial statements, variance, audit.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

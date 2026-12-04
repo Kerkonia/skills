@@ -1,0 +1,9 @@
+{
+  "name": "work-sales",
+  "version": "1.0.0",
+  "description": "Sales: account research, call preparation, deal review, prospecting, daily briefing.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

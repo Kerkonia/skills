@@ -1,0 +1,9 @@
+{
+  "name": "work-customer-support",
+  "version": "1.0.0",
+  "description": "Customer support: ticket triage, replies, help articles, escalations.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

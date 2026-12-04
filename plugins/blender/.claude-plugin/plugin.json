@@ -1,7 +1,7 @@
 {
   "name": "blender",
   "version": "1.0.0",
-  "description": "Blender en ligne de commande : modélisation, matériaux, éclairage, squelette, animation, rendu et export.",
+  "description": "Blender from the command line: modelling, materials, lighting, rigging, animation, rendering and export.",
   "author": {
     "name": "Kerkonia"
   },

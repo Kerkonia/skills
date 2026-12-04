@@ -1,0 +1,9 @@
+{
+  "name": "company-data-analytics",
+  "version": "1.0.0",
+  "description": "Data analytics: metrics, dashboards, studies (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

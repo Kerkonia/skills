@@ -1,0 +1,9 @@
+{
+  "name": "company-security",
+  "version": "1.0.0",
+  "description": "Security: security review, threats, compliance, incident response (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

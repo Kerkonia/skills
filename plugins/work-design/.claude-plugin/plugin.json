@@ -1,0 +1,9 @@
+{
+  "name": "work-design",
+  "version": "1.0.0",
+  "description": "Product design: critique, design system, user research, accessibility, developer handoff.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,9 +1,0 @@
-{
-  "name": "methode",
-  "version": "1.0.0",
-  "description": "Méthode de développement (obra/superpowers) : remue-méninges, plans, exécution par sous-agents, débogage systématique, tests d'abord, vérification avant de dire « fini », relectures de code, branches.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "MIT"
-}

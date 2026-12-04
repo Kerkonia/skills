@@ -1,0 +1,9 @@
+{
+  "name": "company-operations",
+  "version": "1.0.0",
+  "description": "Operations: processes, quality, supply chain (headcount).",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "MIT"
+}

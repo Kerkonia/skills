@@ -1,9 +1,0 @@
-{
-  "name": "metier-productivity",
-  "version": "1.0.0",
-  "description": "Productivité : tâches, mémoire de travail, organisation de la journée.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}

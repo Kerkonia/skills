@@ -1,0 +1,9 @@
+{
+  "name": "tools-data-ai",
+  "version": "1.0.0",
+  "description": "Data and AI (TerminalSkills): models, RAG, agents, vector stores, analysis.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

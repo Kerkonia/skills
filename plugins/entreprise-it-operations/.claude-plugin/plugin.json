@@ -1,9 +1,0 @@
-{
-  "name": "entreprise-it-operations",
-  "version": "1.0.0",
-  "description": "Exploitation informatique : supervision, incidents, parc, sauvegardes (headcount).",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "MIT"
-}

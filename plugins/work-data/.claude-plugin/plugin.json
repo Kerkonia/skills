@@ -1,0 +1,9 @@
+{
+  "name": "work-data",
+  "version": "1.0.0",
+  "description": "Data: SQL queries, exploration, charts, dashboards, data validation, statistics.",
+  "author": {
+    "name": "Kerkonia"
+  },
+  "license": "Apache-2.0"
+}

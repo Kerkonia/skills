@@ -1,9 +1,0 @@
-{
-  "name": "outils-devops",
-  "version": "1.0.0",
-  "description": "DevOps (TerminalSkills) : conteneurs, déploiement, serveurs, supervision, réseau.",
-  "author": {
-    "name": "Kerkonia"
-  },
-  "license": "Apache-2.0"
-}
