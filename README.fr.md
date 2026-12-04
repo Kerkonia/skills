@@ -7,7 +7,7 @@ plugins par thème. **Un projet installe seulement les plugins dont il a besoin*
 description au contexte de chaque session, donc tout installer coûterait cher et brouillerait le choix des skills.
 
 - Ce que contient chaque plugin : [INVENTORY.md](INVENTORY.md)
-- D'où vient chaque skill et pourquoi il a été pris (ou non) : [CATALOGUE.fr.md](CATALOGUE.fr.md)
+- D'où vient chaque skill et pourquoi il a été pris (ou non) : [CATALOG.md](CATALOG.md) (en anglais)
 - Contrôle de sécurité de chaque skill : [SCAN.md](SCAN.md)
 
 ## Installer
@@ -40,7 +40,7 @@ Un skill s'appelle ensuite `/<plugin>:<skill>` (par exemple `/symfony:doctrine-m
 
 | Projet | Plugins conseillés |
 |---|---|
-| Symfony (OrpiHub, Pepprio, Pignelle) | `symfony`, `php`, `method`, `interface` |
+| Symfony | `symfony`, `php`, `method`, `interface` |
 | Site ou appli React, Vue, nervure | `interface`, `method`, `writing` |
 | Docs en anglais, README | `writing` (ste80-humanizer, diagram-design) |
 | Vidéo, tutoriels, réseaux sociaux | `video`, `blender`, `company-marketing` |
@@ -59,7 +59,7 @@ Les skills ne se modifient pas ici : ils viennent de leur dépôt d'origine, à 
 4. `scripts/scan.sh` : contrôle SkillSpector de chaque skill, puis `SCAN.md`. Relire tout nouveau constat CRITICAL ou HIGH avant de publier.
 
 Ajouter une source : une entrée dans `sources.json` (dépôt, commit, licence, plugins), une description en français dans
-`scripts/plugins.json` pour chaque nouveau plugin, une ligne dans `CATALOGUE.fr.md`. Seules les licences qui permettent la
+`scripts/plugins.json` pour chaque nouveau plugin, une ligne dans `CATALOG.md`. Seules les licences qui permettent la
 copie sont reprises (MIT, Apache 2.0, AGPL dans un plugin à part). Un dépôt sans licence est seulement référencé.
 
 ## Licences
